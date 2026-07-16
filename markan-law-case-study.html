@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Markan Law Website Redesign — Work in Progress | Aarush Bhatt</title>
+<meta name="description" content="Case study: an in-progress redesign of an immigration law firm's website. SEO audit, design system, and process.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,600&family=Literata:opsz,wght@7..72,400;7..72,400;7..72,600&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1c1917;      /* near-black, warm cast */
+    --paper:#f7f3ec;    /* unbleached paper */
+    --white:#ffffff;
+    --grey:#57534e;
+    --grey-light:#a8a29e;
+    --rule:#d6d0c4;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--paper);color:var(--ink);font-family:'Literata',Georgia,serif;font-size:1.0625rem;line-height:1.7}
+  .label{font-family:'Public Sans',system-ui,sans-serif;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+  .display{font-family:'Bodoni Moda',Didot,serif}
+
+  .wip{background:var(--ink);color:var(--paper);text-align:center;padding:.6rem 1rem;font-family:'Public Sans',system-ui,sans-serif;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+  .wip strong{color:var(--white)}
+
+  .cover{background:var(--ink);color:var(--paper);padding:5rem 1.5rem 4.5rem;text-align:center}
+  .cover .label{color:var(--grey-light);margin-bottom:1.5rem}
+  .cover h1{font-family:'Bodoni Moda',Didot,serif;font-weight:400;font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;color:var(--white);max-width:16ch;margin:0 auto 1.5rem}
+  .cover p{max-width:52ch;margin:0 auto;color:var(--grey-light);font-size:1rem}
+
+  main{max-width:44rem;margin:0 auto;padding:0 1.5rem}
+  section{padding:3.5rem 0;border-bottom:1px solid var(--rule)}
+  section:last-of-type{border-bottom:none}
+  .num{font-family:'Bodoni Moda',Didot,serif;font-size:2.6rem;line-height:1;color:transparent;-webkit-text-stroke:1px var(--grey);display:block;margin-bottom:.75rem}
+  h2{font-family:'Public Sans',system-ui,sans-serif;font-size:1.05rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1.25rem}
+  p{margin-bottom:1.1rem}
+  p:last-child{margin-bottom:0}
+  ul{list-style:none;margin-bottom:1.1rem}
+  li{padding:.65rem 0;border-bottom:1px solid var(--rule);display:flex;gap:1rem;align-items:baseline}
+  li:last-child{border-bottom:none}
+  li .li-num{font-family:'Bodoni Moda',Didot,serif;font-size:1.05rem;color:var(--grey);min-width:1.6rem}
+  .note{font-size:.9rem;color:var(--grey);border-left:2px solid var(--ink);padding-left:1rem;margin-top:1.5rem}
+  .status-open{color:var(--grey);font-style:italic}
+
+  .colophon{background:var(--ink);color:var(--grey-light);padding:3.5rem 1.5rem;text-align:center;font-size:.9rem}
+  .colophon .label{color:var(--paper);margin-bottom:1rem}
+  .colophon a{color:var(--paper)}
+  @media (max-width:480px){ .cover{padding:3.5rem 1rem 3rem} section{padding:2.5rem 0} }
+</style>
+</head>
+<body>
+
+<div class="wip"><strong>Work in progress</strong> — mockup and audit stage. Not the live site. All copy pending attorney review.</div>
+
+<header class="cover">
+  <p class="label">Case Study · Summer 2026 Internship</p>
+  <h1>Redesigning an immigration firm's website</h1>
+  <p>Markan Law LLC, an immigration practice in Hillsborough, New Jersey. I'm rebuilding the firm's web presence from the outside in: audit first, then design. Built with Claude as the working partner; every finding verified before it was acted on.</p>
+</header>
+
+<main>
+
+<section>
+  <span class="num">I</span>
+  <h2>The starting point: an SEO &amp; technical audit</h2>
+  <p>Before touching design, I audited the existing site from the outside — homepage, robots.txt, sitemap, and interior pages. The foundations turned out solid (canonicals, sitemap, social tags all fine), but the audit surfaced real, fixable problems:</p>
+  <ul>
+    <li><span class="li-num">01</span>A sitewide metadata template bug leaving unresolved placeholder text in every interior page's search snippet.</li>
+    <li><span class="li-num">02</span>Outdated location data: site metadata still pointed to the firm's previous office, hurting local search consistency.</li>
+    <li><span class="li-num">03</span>Multiple stacked top-level headings on the homepage instead of one clear H1.</li>
+    <li><span class="li-num">04</span>A recurring spelling error baked into navigation labels and URLs.</li>
+  </ul>
+  <p>The findings were ranked by impact versus effort — the metadata bug is the highest-impact, lowest-effort fix and leads the recommendation list.</p>
+</section>
+
+<section>
+  <span class="num">II</span>
+  <h2>Design pass one: escaping the template look</h2>
+  <p>The first redesign mockup was fine and forgettable — a tasteful editorial serif that looked like every other AI-assisted refresh. So it was rejected and rerun with a real concept: the page as a bound legal volume.</p>
+  <p>The rebuilt system used an engraved-certificate typeface for display (the lettering style of diplomas and formal documents), numbered chapter indices instead of card grids, a title plate instead of a generic nav bar, and a colophon instead of a link-farm footer. Section motion alternated direction like turning pages, and collapsed to simple fades for readers with reduced motion enabled.</p>
+</section>
+
+<section>
+  <span class="num">III</span>
+  <h2>Design pass two: the monochrome system</h2>
+  <p>The navy theme was retired the next day for something stricter: a warm-cast monochrome ramp in the family of iron-gall ink and unbleached paper. No accent color. Links are underlined ink; buttons are full black-and-white inversions. Every text-and-surface pairing was verified at WCAG AAA contrast <em>before</em> any CSS was written.</p>
+  <p>Typography roles were rebuilt: serif for reading (a face designed for long-form text), grotesk for labels — specifically the U.S. government's own web typeface for headings and buttons, a deliberate choice for an immigration practice. The bound-volume idea became literal: dark covers at both ends of the page, paper chapters in between.</p>
+  <p>Scroll behavior was tuned with explicit ethics rules: text reaches full contrast while still low in the viewport, body paragraphs are never animated, mobile stays an ordinary scroll, zoom is never disabled, and nothing hijacks the reader's control.</p>
+  <p class="note">This page you're reading uses that design system — the palette, type roles, and chapter structure are the ones built for the client mockup.</p>
+</section>
+
+<section>
+  <span class="num">IV</span>
+  <h2>How it was built</h2>
+  <p>The working method, on every pass: Claude (Cowork) does the mechanical work — audits, contrast math, code, screenshots — and I make the calls. Each design iteration was rendered and screenshotted at desktop and phone widths, checked for console errors, and reviewed against a checklist (one H1, zoom enabled, reduced-motion fallbacks). That review process caught real bugs before they shipped, including a CSS specificity collision and a headline that wrapped badly at scale.</p>
+  <p>Nothing was accepted just because it looked done. The first design pass was thrown out for being generic; the second theme was retired in a day when a stronger direction emerged. Iteration is the feature, not the failure.</p>
+</section>
+
+<section>
+  <span class="num">V</span>
+  <h2>Where it stands</h2>
+  <ul>
+    <li><span class="li-num">✓</span>External SEO/technical audit complete, findings ranked and reported.</li>
+    <li><span class="li-num">✓</span>Full design system and hand-coded homepage mockup (two major iterations).</li>
+    <li><span class="li-num">✓</span>Accessibility verified: AAA contrast, reduced-motion support, no scroll hijack.</li>
+    <li><span class="li-num">…</span><span class="status-open">Scope confirmation and CMS access from the firm — pending.</span></li>
+    <li><span class="li-num">…</span><span class="status-open">Attorney review of all draft copy — pending.</span></li>
+    <li><span class="li-num">…</span><span class="status-open">Localized black-and-white photography — open.</span></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="colophon">
+  <p class="label">Colophon</p>
+  <p>Case study by Aarush Bhatt · Summer 2026<br>
+  Built with Claude Cowork and Claude Code · Set in Bodoni Moda, Literata &amp; Public Sans<br>
+  <a href="mailto:aarush7bhatt@gmail.com">aarush7bhatt@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
