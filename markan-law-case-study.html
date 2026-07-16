@@ -92,8 +92,15 @@
 
 <section>
   <span class="num">IV</span>
-  <h2>How it was built</h2>
-  <p>The working method, on every pass: Claude (Cowork) does the mechanical work — audits, contrast math, code, screenshots — and I make the calls. Each design iteration was rendered and screenshotted at desktop and phone widths, checked for console errors, and reviewed against a checklist (one H1, zoom enabled, reduced-motion fallbacks). That review process caught real bugs before they shipped, including a CSS specificity collision and a headline that wrapped badly at scale.</p>
+  <h2>How it was built: the tools and skills</h2>
+  <p>The working method, on every pass: Claude (Cowork) does the mechanical work and I make the calls. The specifics, by stage:</p>
+  <ul>
+    <li><span class="li-num">01</span><span><strong>The audit</strong> ran through dedicated SEO skills (site audit + technical SEO) rather than freeform prompting — structured crawls of the homepage, robots.txt, sitemap, and interior pages, with findings ranked by impact versus effort.</span></li>
+    <li><span class="li-num">02</span><span><strong>The design system</strong> is built on CSS custom properties (design tokens): the whole palette lives in a handful of named variables, so retiring the navy theme for monochrome meant changing tokens, not hunting through the stylesheet. Every text-and-background pairing was contrast-checked by script against WCAG AAA <em>before</em> any layout was written.</span></li>
+    <li><span class="li-num">03</span><span><strong>Typography</strong> is three licensed Google Fonts with deliberate roles: a high-contrast Didone for display (the engraved-certificate rationale), a long-form reading serif for body text, and the U.S. government's own web typeface for labels and buttons.</span></li>
+    <li><span class="li-num">04</span><span><strong>Scroll and motion</strong> use the Lenis smoothing library on desktop plus scroll-linked reveals on display text only — and every effect collapses via the <code>prefers-reduced-motion</code> media query, so users who disable animation get a static, full-contrast page.</span></li>
+    <li><span class="li-num">05</span><span><strong>Verification</strong> was a checklist, not a vibe: each iteration rendered and screenshotted at 1440px and 390px, console checked for errors, one H1 confirmed, zoom never disabled. That process caught real bugs before they shipped, including a CSS specificity collision and a headline wrapping to four lines at scale.</span></li>
+  </ul>
   <p>Nothing was accepted just because it looked done. The first design pass was thrown out for being generic; the second theme was retired in a day when a stronger direction emerged. Iteration is the feature, not the failure.</p>
 </section>
 
